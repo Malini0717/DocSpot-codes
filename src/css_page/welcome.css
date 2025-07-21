@@ -1,0 +1,124 @@
+/* WelcomeScreen.css */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  .welcome-container {
+    width: 100vw;
+    height: 100vh;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    user-select: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .content {
+    text-align: center;
+    padding: 40px;
+  }
+  
+  .logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+  }
+  
+  .logo-icon {
+    font-size: 4rem;
+    margin-right: 20px;
+  }
+  
+  .logo h1 {
+    font-size: 4rem;
+    color: #228B22;
+    font-weight: bold;
+  }
+  
+  .tagline {
+    font-size: 1.5rem;
+    color: #666;
+    margin-bottom: 40px;
+    font-weight: 300;
+  }
+  
+  .welcome-text {
+    font-size: 3rem;
+    color: #228B22;
+    margin-bottom: 40px;
+    font-weight: 600;
+  }
+  
+  .tap-instruction {
+    font-size: 1.2rem;
+    color: #888;
+    font-style: italic;
+    animation: pulse 2s infinite;
+  }
+  
+  @keyframes pulse {
+    0%, 100% {
+      opacity: 0.6;
+    }
+    50% {
+      opacity: 1;
+    }
+  }
+  
+  /* Touch screen optimizations */
+  .welcome-container:active {
+    background-color: #f8f9fa;
+    transition: background-color 0.1s ease;
+  }
+  
+  /* Responsive design */
+  @media (max-width: 768px) {
+    .logo h1 {
+      font-size: 3rem;
+    }
+    
+    .logo-icon {
+      font-size: 3rem;
+      margin-right: 15px;
+    }
+    
+    .welcome-text {
+      font-size: 2.5rem;
+    }
+    
+    .tagline {
+      font-size: 1.3rem;
+    }
+    
+    .tap-instruction {
+      font-size: 1.1rem;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .logo h1 {
+      font-size: 2.5rem;
+    }
+    
+    .logo-icon {
+      font-size: 2.5rem;
+    }
+    
+    .welcome-text {
+      font-size: 2rem;
+    }
+    
+    .tagline {
+      font-size: 1.1rem;
+    }
+    
+    .content {
+      padding: 20px;
+    }
+  }
